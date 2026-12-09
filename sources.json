@@ -1,0 +1,86 @@
+[
+  {
+    "name": "CarNewsChina",
+    "region": "China",
+    "type": "media",
+    "url": "https://carnewschina.com/feed/"
+  },
+  {
+    "name": "Toyota Global",
+    "region": "Global",
+    "type": "OEM",
+    "url": "https://global.toyota/export/en/allnews_rss.xml"
+  },
+  {
+    "name": "Honda Europe",
+    "region": "Europe",
+    "type": "OEM",
+    "url": "https://hondanews.eu/eu/en/cars/rss/pressreleases/feed.rss"
+  },
+  {
+    "name": "China discovery",
+    "region": "China",
+    "type": "discovery",
+    "query": "(site:autonews.gasgoo.com OR site:cnevpost.com OR site:carnewschina.com OR site:byd.com) (launch OR vehicle OR technology)"
+  },
+  {
+    "name": "Europe discovery",
+    "region": "Europe",
+    "type": "discovery",
+    "query": "(site:press.bmwgroup.com OR site:volkswagen-newsroom.com OR site:media.mercedes-benz.com OR site:media.renault.com OR site:autocar.co.uk OR site:stellantis.com) (vehicle OR launch OR technology)"
+  },
+  {
+    "name": "South Korea discovery",
+    "region": "South Korea",
+    "type": "discovery",
+    "query": "(site:hyundai.com OR site:kiamedia.com OR site:hyundaimotorgroup.com OR site:genesis.com) (vehicle OR launch OR technology)"
+  },
+  {
+    "name": "Japan discovery",
+    "region": "Japan",
+    "type": "discovery",
+    "query": "(site:global.toyota OR site:global.honda OR site:global.nissannews.com OR site:mazda.com) (vehicle OR launch OR technology)"
+  },
+  {
+    "name": "India discovery",
+    "region": "India",
+    "type": "discovery",
+    "query": "(site:autocarindia.com OR site:auto.hindustantimes.com OR site:tatamotors.com OR site:mahindra.com OR site:marutisuzuki.com) (vehicle OR launch OR technology)"
+  },
+  {
+    "name": "North America discovery",
+    "region": "North America",
+    "type": "discovery",
+    "query": "(site:media.ford.com OR site:news.gm.com OR site:insideevs.com OR site:electrek.co OR site:pressroom.toyota.com) (vehicle OR launch OR technology)"
+  },
+  {
+    "name": "Latin America discovery",
+    "region": "Latin America",
+    "type": "discovery",
+    "query": "(site:motor1.uol.com.br OR site:insideevs.uol.com.br OR site:autocosmos.com OR site:media.stellantis.com) (carro OR vehículo OR lançamento OR launch)"
+  },
+  {
+    "name": "Southeast Asia discovery",
+    "region": "Southeast Asia",
+    "type": "discovery",
+    "query": "(site:paultan.org OR site:autodeft.com OR site:autofun.co.id OR site:vinfastauto.com) (car OR launch OR vehicle OR mobil)"
+  },
+  {
+    "name": "Australia discovery",
+    "region": "Australia",
+    "type": "discovery",
+    "query": "(site:drive.com.au OR site:goauto.com.au OR site:carexpert.com.au) (car OR launch OR technology)"
+  },
+  {
+    "name": "Middle East & Africa discovery",
+    "region": "Middle East & Africa",
+    "type": "discovery",
+    "query": "(site:drivearabia.com OR site:cars.co.za OR site:thenationalnews.com) (car OR launch OR vehicle)"
+  },
+  {
+    "name": "Supplier technology discovery",
+    "region": "Global",
+    "type": "discovery",
+    "query": "(site:valeo.com OR site:bosch-mobility.com OR site:continental.com OR site:forvia.com OR site:zf.com OR site:magna.com OR site:ams-osram.com) (automotive OR vehicle OR mobility)"
+  }
+]
