@@ -82,5 +82,453 @@
     "region": "Global",
     "type": "discovery",
     "query": "(site:valeo.com OR site:bosch-mobility.com OR site:continental.com OR site:forvia.com OR site:zf.com OR site:magna.com OR site:ams-osram.com) (automotive OR vehicle OR mobility)"
+  },
+  {
+    "name": "DVN public discovery",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Industry media",
+    "query": "site:drivingvisionnews.com"
+  },
+  {
+    "name": "China · OEM 1",
+    "region": "China",
+    "type": "discovery",
+    "segment": "OEM",
+    "query": "(site:byd.com OR site:geely.com OR site:saicmotor.com OR site:cheryinternational.com OR site:gwm-global.com) (vehicle OR launch OR automotive)"
+  },
+  {
+    "name": "China · OEM 2",
+    "region": "China",
+    "type": "discovery",
+    "segment": "OEM",
+    "query": "(site:changan.com.cn OR site:nio.com OR site:xpeng.com OR site:lixiang.com OR site:leapmotor.com) (vehicle OR launch OR automotive)"
+  },
+  {
+    "name": "China · OEM 3",
+    "region": "China",
+    "type": "discovery",
+    "segment": "OEM",
+    "query": "(site:zeekrgroup.com OR site:mi.com OR site:dfmc.com.cn OR site:faw.com OR site:gac-motor.com) (vehicle OR launch OR automotive)"
+  },
+  {
+    "name": "China · OEM 4",
+    "region": "China",
+    "type": "discovery",
+    "segment": "OEM",
+    "query": "(site:baicglobal.com OR site:seres.cn) (vehicle OR launch OR automotive)"
+  },
+  {
+    "name": "Europe · OEM 1",
+    "region": "Europe",
+    "type": "discovery",
+    "segment": "OEM",
+    "query": "(site:volkswagen-newsroom.com OR site:audi-mediacenter.com OR site:press.bmwgroup.com OR site:media.mercedes-benz.com OR site:newsroom.porsche.com) (vehicle OR launch OR automotive)"
+  },
+  {
+    "name": "Europe · OEM 2",
+    "region": "Europe",
+    "type": "discovery",
+    "segment": "OEM",
+    "query": "(site:media.renault.com OR site:media.stellantis.com OR site:media.volvocars.com OR site:media.polestar.com OR site:skoda-storyboard.com) (vehicle OR launch OR automotive)"
+  },
+  {
+    "name": "Europe · OEM 3",
+    "region": "Europe",
+    "type": "discovery",
+    "segment": "OEM",
+    "query": "(site:seat-cupra-mediacenter.com OR site:media.jaguarlandrover.com OR site:ferrari.com OR site:astonmartin.com OR site:bentleymedia.com) (vehicle OR launch OR automotive)"
+  },
+  {
+    "name": "Europe · OEM 4",
+    "region": "Europe",
+    "type": "discovery",
+    "segment": "OEM",
+    "query": "(site:media.dacia.com) (vehicle OR launch OR automotive)"
+  },
+  {
+    "name": "Japan · OEM 1",
+    "region": "Japan",
+    "type": "discovery",
+    "segment": "OEM",
+    "query": "(site:global.toyota OR site:global.honda OR site:global.nissannews.com OR site:newsroom.mazda.com OR site:subaru.co.jp) (vehicle OR launch OR automotive)"
+  },
+  {
+    "name": "Japan · OEM 2",
+    "region": "Japan",
+    "type": "discovery",
+    "segment": "OEM",
+    "query": "(site:globalsuzuki.com OR site:mitsubishi-motors.com OR site:isuzu.co.jp OR site:hino-global.com) (vehicle OR launch OR automotive)"
+  },
+  {
+    "name": "South Korea · OEM 1",
+    "region": "South Korea",
+    "type": "discovery",
+    "segment": "OEM",
+    "query": "(site:hyundai.com OR site:kiamedia.com OR site:genesis.com OR site:hyundaimotorgroup.com OR site:kg-mobility.com) (vehicle OR launch OR automotive)"
+  },
+  {
+    "name": "North America · OEM 1",
+    "region": "North America",
+    "type": "discovery",
+    "segment": "OEM",
+    "query": "(site:media.ford.com OR site:news.gm.com OR site:tesla.com OR site:rivian.com OR site:lucidmotors.com) (vehicle OR launch OR automotive)"
+  },
+  {
+    "name": "North America · OEM 2",
+    "region": "North America",
+    "type": "discovery",
+    "segment": "OEM",
+    "query": "(site:paccar.com OR site:daimlertruck.com) (vehicle OR launch OR automotive)"
+  },
+  {
+    "name": "India · OEM 1",
+    "region": "India",
+    "type": "discovery",
+    "segment": "OEM",
+    "query": "(site:tatamotors.com OR site:mahindra.com OR site:marutisuzuki.com OR site:ashokleyland.com OR site:bajajauto.com) (vehicle OR launch OR automotive)"
+  },
+  {
+    "name": "India · OEM 2",
+    "region": "India",
+    "type": "discovery",
+    "segment": "OEM",
+    "query": "(site:tvsmotor.com OR site:heromotocorp.com OR site:atherenergy.com OR site:olaelectric.com OR site:forcemotors.com) (vehicle OR launch OR automotive)"
+  },
+  {
+    "name": "India · OEM 3",
+    "region": "India",
+    "type": "discovery",
+    "segment": "OEM",
+    "query": "(site:eichermotors.com) (vehicle OR launch OR automotive)"
+  },
+  {
+    "name": "Southeast Asia · OEM 1",
+    "region": "Southeast Asia",
+    "type": "discovery",
+    "segment": "OEM",
+    "query": "(site:vinfastauto.com OR site:proton.com OR site:perodua.com.my) (vehicle OR launch OR automotive)"
+  },
+  {
+    "name": "Global · Systems & components 1",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Systems & components",
+    "query": "(site:valeo.com OR site:bosch-presse.de OR site:zf.com OR site:continental.com OR site:aumovio.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Systems & components 2",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Systems & components",
+    "query": "(site:forvia.com OR site:magna.com OR site:denso.com OR site:aisin.com OR site:mobis.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Systems & components 3",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Systems & components",
+    "query": "(site:aptiv.com OR site:autoliv.com OR site:schaeffler.com OR site:borgwarner.com OR site:astemo.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Systems & components 4",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Systems & components",
+    "query": "(site:jtekt.co.jp OR site:nidec.com OR site:sumitomoelectric.com OR site:yazaki-group.com OR site:lear.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Systems & components 5",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Systems & components",
+    "query": "(site:adient.com OR site:brose.com OR site:antolin.com OR site:yanfeng.com OR site:opmobility.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Systems & components 6",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Systems & components",
+    "query": "(site:gestamp.com OR site:motherson.com OR site:ficosa.com OR site:harman.com OR site:visteon.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Systems & components 7",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Systems & components",
+    "query": "(site:gentex.com OR site:news.panasonic.com OR site:lgnewsroom.com OR site:samsungdisplay.com OR site:boe.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Systems & components 8",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Systems & components",
+    "query": "(site:auo.com OR site:webasto-group.com OR site:eberspaecher.com OR site:brembo.com OR site:michelin.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Systems & components 9",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Systems & components",
+    "query": "(site:bridgestone.com OR site:goodyear.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Lighting & optics 1",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Lighting & optics",
+    "query": "(site:hella.com OR site:koito.co.jp OR site:stanley.co.jp OR site:marelli.com OR site:zkw-group.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Lighting & optics 2",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Lighting & optics",
+    "query": "(site:slworld.com OR site:xyl.cn OR site:hasco-group.com OR site:varroc.com OR site:lumaxworld.in) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Lighting & optics 3",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Lighting & optics",
+    "query": "(site:fiemindustries.com OR site:unominda.com OR site:neolitezkw.com OR site:ams-osram.com OR site:nichia.co.jp) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Lighting & optics 4",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Lighting & optics",
+    "query": "(site:seoulsemicon.com OR site:lumileds.com OR site:edison-opto.com.tw OR site:jenoptik.com OR site:instrumentsystems.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Lighting & optics 5",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Lighting & optics",
+    "query": "(site:lumentum.com OR site:coherent.com OR site:covestro.com OR site:lumissil.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Semiconductors & electronics 1",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Semiconductors & electronics",
+    "query": "(site:nxp.com OR site:infineon.com OR site:st.com OR site:renesas.com OR site:onsemi.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Semiconductors & electronics 2",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Semiconductors & electronics",
+    "query": "(site:ti.com OR site:qualcomm.com OR site:nvidianews.nvidia.com OR site:mobileye.com OR site:ambarella.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Semiconductors & electronics 3",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Semiconductors & electronics",
+    "query": "(site:melexis.com OR site:elmos.com OR site:analog.com OR site:microchip.com OR site:rohm.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Semiconductors & electronics 4",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Semiconductors & electronics",
+    "query": "(site:murata.com OR site:tdk.com OR site:vishay.com OR site:te.com OR site:amphenol.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Semiconductors & electronics 5",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Semiconductors & electronics",
+    "query": "(site:molex.com OR site:honhai.com OR site:tsmc.com OR site:gf.com OR site:horizon.auto) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Semiconductors & electronics 6",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Semiconductors & electronics",
+    "query": "(site:blacksesame.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Batteries & materials 1",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Batteries & materials",
+    "query": "(site:catl.com OR site:lgensol.com OR site:samsungsdi.com OR site:skon.com OR site:panasonic.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Batteries & materials 2",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Batteries & materials",
+    "query": "(site:gotion.com OR site:evebattery.com OR site:northvolt.com OR site:basf.com OR site:dow.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Batteries & materials 3",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Batteries & materials",
+    "query": "(site:sabic.com OR site:dupont.com OR site:evonik.com OR site:arkema.com OR site:idemitsu.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Batteries & materials 4",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Batteries & materials",
+    "query": "(site:asahi-kasei.com OR site:agc.com OR site:corning.com OR site:saint-gobain.com OR site:novelis.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Batteries & materials 5",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Batteries & materials",
+    "query": "(site:arcelormittal.com OR site:nipponsteel.com OR site:albemarle.com OR site:umicore.com OR site:sglcarbon.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Batteries & materials 6",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Batteries & materials",
+    "query": "(site:syensqo.com OR site:celanese.com OR site:trinseo.com OR site:3m.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Software, sensing & engineering 1",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Software, sensing & engineering",
+    "query": "(site:hesaitech.com OR site:robosense.ai OR site:ouster.com OR site:aeva.com OR site:innoviz.tech) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Software, sensing & engineering 2",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Software, sensing & engineering",
+    "query": "(site:luminartech.com OR site:waymo.com OR site:appliedintuition.com OR site:elektrobit.com OR site:vector.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Software, sensing & engineering 3",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Software, sensing & engineering",
+    "query": "(site:dspace.com OR site:etas.com OR site:qnx.com OR site:kpit.com OR site:tataelxsi.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Software, sensing & engineering 4",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Software, sensing & engineering",
+    "query": "(site:edag.com OR site:avl.com OR site:fev.com OR site:iav.com OR site:3ds.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Software, sensing & engineering 5",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Software, sensing & engineering",
+    "query": "(site:ansys.com OR site:keysight.com OR site:siemens.com OR site:synopsys.com OR site:autodesk.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "India · Systems & components 1",
+    "region": "India",
+    "type": "discovery",
+    "segment": "Systems & components",
+    "query": "(site:anandgroupindia.com OR site:sonacomstar.com OR site:bharatforge.com OR site:endurancegroup.com OR site:suprajit.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "India · Systems & components 2",
+    "region": "India",
+    "type": "discovery",
+    "segment": "Systems & components",
+    "query": "(site:sandhargroup.com OR site:ranegroup.com OR site:ricoauto.in OR site:subros.com OR site:pricol.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "India · Systems & components 3",
+    "region": "India",
+    "type": "discovery",
+    "segment": "Systems & components",
+    "query": "(site:jbmgroup.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Industry media 1",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Industry media",
+    "query": "(site:drivingvisionnews.com OR site:marklines.com OR site:automotiveworld.com OR site:just-auto.com OR site:autonews.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Industry media 2",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Industry media",
+    "query": "(site:europe.autonews.com OR site:wardsauto.com OR site:automotivelogistics.media OR site:automotiveinteriorsworld.com OR site:automotivetestingtechnologyinternational.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Industry media 3",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Industry media",
+    "query": "(site:adasandautonomousvehicleinternational.com OR site:ledinside.com OR site:led-professional.com OR site:electrive.com OR site:insideevs.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Industry media 4",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Industry media",
+    "query": "(site:motor1.com OR site:autocar.co.uk OR site:caranddriver.com OR site:saemediagroup.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "China · Industry media 1",
+    "region": "China",
+    "type": "discovery",
+    "segment": "Industry media",
+    "query": "(site:carnewschina.com OR site:autonews.gasgoo.com OR site:cnevpost.com OR site:chinadaily.com.cn OR site:yicaiglobal.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "China · Industry media 2",
+    "region": "China",
+    "type": "discovery",
+    "segment": "Industry media",
+    "query": "(site:36kr.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "India · Industry media 1",
+    "region": "India",
+    "type": "discovery",
+    "segment": "Industry media",
+    "query": "(site:autocarindia.com OR site:auto.economictimes.indiatimes.com OR site:autocarpro.in OR site:auto.hindustantimes.com OR site:bikewale.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Regulation & research 1",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Regulation & research",
+    "query": "(site:unece.org OR site:euroncap.com OR site:iihs.org OR site:nhtsa.gov OR site:ec.europa.eu) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Regulation & research 2",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Regulation & research",
+    "query": "(site:acea.auto OR site:oica.net OR site:iea.org OR site:sae.org OR site:theicct.org) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Regulation & research 3",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Regulation & research",
+    "query": "(site:clepa.eu OR site:acma.in OR site:araiindia.com OR site:jama.or.jp OR site:jato.com) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Regulation & research 4",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Regulation & research",
+    "query": "(site:spglobal.com OR site:fraunhofer.de OR site:ces.tech OR site:iaa-mobility.com OR site:autoshanghai.org) (automotive OR vehicle OR mobility OR car)"
+  },
+  {
+    "name": "Global · Regulation & research 5",
+    "region": "Global",
+    "type": "discovery",
+    "segment": "Regulation & research",
+    "query": "(site:japan-mobility-show.com OR site:sema.org) (automotive OR vehicle OR mobility OR car)"
   }
 ]
