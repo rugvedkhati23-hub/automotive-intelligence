@@ -1,0 +1,1664 @@
+[
+  {
+    "name": "BYD",
+    "domain": "byd.com",
+    "region": "China",
+    "segment": "OEM"
+  },
+  {
+    "name": "Geely",
+    "domain": "geely.com",
+    "region": "China",
+    "segment": "OEM"
+  },
+  {
+    "name": "SAIC",
+    "domain": "saicmotor.com",
+    "region": "China",
+    "segment": "OEM"
+  },
+  {
+    "name": "Chery",
+    "domain": "cheryinternational.com",
+    "region": "China",
+    "segment": "OEM"
+  },
+  {
+    "name": "Great Wall",
+    "domain": "gwm-global.com",
+    "region": "China",
+    "segment": "OEM"
+  },
+  {
+    "name": "Changan",
+    "domain": "changan.com.cn",
+    "region": "China",
+    "segment": "OEM"
+  },
+  {
+    "name": "NIO",
+    "domain": "nio.com",
+    "region": "China",
+    "segment": "OEM"
+  },
+  {
+    "name": "XPeng",
+    "domain": "xpeng.com",
+    "region": "China",
+    "segment": "OEM"
+  },
+  {
+    "name": "Li Auto",
+    "domain": "lixiang.com",
+    "region": "China",
+    "segment": "OEM"
+  },
+  {
+    "name": "Leapmotor",
+    "domain": "leapmotor.com",
+    "region": "China",
+    "segment": "OEM"
+  },
+  {
+    "name": "Zeekr",
+    "domain": "zeekrgroup.com",
+    "region": "China",
+    "segment": "OEM"
+  },
+  {
+    "name": "Xiaomi",
+    "domain": "mi.com",
+    "region": "China",
+    "segment": "OEM"
+  },
+  {
+    "name": "Dongfeng",
+    "domain": "dfmc.com.cn",
+    "region": "China",
+    "segment": "OEM"
+  },
+  {
+    "name": "FAW",
+    "domain": "faw.com",
+    "region": "China",
+    "segment": "OEM"
+  },
+  {
+    "name": "GAC",
+    "domain": "gac-motor.com",
+    "region": "China",
+    "segment": "OEM"
+  },
+  {
+    "name": "BAIC",
+    "domain": "baicglobal.com",
+    "region": "China",
+    "segment": "OEM"
+  },
+  {
+    "name": "Seres",
+    "domain": "seres.cn",
+    "region": "China",
+    "segment": "OEM"
+  },
+  {
+    "name": "Volkswagen",
+    "domain": "volkswagen-newsroom.com",
+    "region": "Europe",
+    "segment": "OEM"
+  },
+  {
+    "name": "Audi",
+    "domain": "audi-mediacenter.com",
+    "region": "Europe",
+    "segment": "OEM"
+  },
+  {
+    "name": "BMW",
+    "domain": "press.bmwgroup.com",
+    "region": "Europe",
+    "segment": "OEM"
+  },
+  {
+    "name": "Mercedes-Benz",
+    "domain": "media.mercedes-benz.com",
+    "region": "Europe",
+    "segment": "OEM"
+  },
+  {
+    "name": "Porsche",
+    "domain": "newsroom.porsche.com",
+    "region": "Europe",
+    "segment": "OEM"
+  },
+  {
+    "name": "Renault",
+    "domain": "media.renault.com",
+    "region": "Europe",
+    "segment": "OEM"
+  },
+  {
+    "name": "Stellantis",
+    "domain": "media.stellantis.com",
+    "region": "Europe",
+    "segment": "OEM"
+  },
+  {
+    "name": "Volvo",
+    "domain": "media.volvocars.com",
+    "region": "Europe",
+    "segment": "OEM"
+  },
+  {
+    "name": "Polestar",
+    "domain": "media.polestar.com",
+    "region": "Europe",
+    "segment": "OEM"
+  },
+  {
+    "name": "Skoda",
+    "domain": "skoda-storyboard.com",
+    "region": "Europe",
+    "segment": "OEM"
+  },
+  {
+    "name": "SEAT / CUPRA",
+    "domain": "seat-cupra-mediacenter.com",
+    "region": "Europe",
+    "segment": "OEM"
+  },
+  {
+    "name": "JLR",
+    "domain": "media.jaguarlandrover.com",
+    "region": "Europe",
+    "segment": "OEM"
+  },
+  {
+    "name": "Ferrari",
+    "domain": "ferrari.com",
+    "region": "Europe",
+    "segment": "OEM"
+  },
+  {
+    "name": "Aston Martin",
+    "domain": "astonmartin.com",
+    "region": "Europe",
+    "segment": "OEM"
+  },
+  {
+    "name": "Bentley",
+    "domain": "bentleymedia.com",
+    "region": "Europe",
+    "segment": "OEM"
+  },
+  {
+    "name": "Dacia",
+    "domain": "media.dacia.com",
+    "region": "Europe",
+    "segment": "OEM"
+  },
+  {
+    "name": "Toyota",
+    "domain": "global.toyota",
+    "region": "Japan",
+    "segment": "OEM"
+  },
+  {
+    "name": "Honda",
+    "domain": "global.honda",
+    "region": "Japan",
+    "segment": "OEM"
+  },
+  {
+    "name": "Nissan",
+    "domain": "global.nissannews.com",
+    "region": "Japan",
+    "segment": "OEM"
+  },
+  {
+    "name": "Mazda",
+    "domain": "newsroom.mazda.com",
+    "region": "Japan",
+    "segment": "OEM"
+  },
+  {
+    "name": "Subaru",
+    "domain": "subaru.co.jp",
+    "region": "Japan",
+    "segment": "OEM"
+  },
+  {
+    "name": "Suzuki",
+    "domain": "globalsuzuki.com",
+    "region": "Japan",
+    "segment": "OEM"
+  },
+  {
+    "name": "Mitsubishi",
+    "domain": "mitsubishi-motors.com",
+    "region": "Japan",
+    "segment": "OEM"
+  },
+  {
+    "name": "Isuzu",
+    "domain": "isuzu.co.jp",
+    "region": "Japan",
+    "segment": "OEM"
+  },
+  {
+    "name": "Hino",
+    "domain": "hino-global.com",
+    "region": "Japan",
+    "segment": "OEM"
+  },
+  {
+    "name": "Hyundai",
+    "domain": "hyundai.com",
+    "region": "South Korea",
+    "segment": "OEM"
+  },
+  {
+    "name": "Kia",
+    "domain": "kiamedia.com",
+    "region": "South Korea",
+    "segment": "OEM"
+  },
+  {
+    "name": "Genesis",
+    "domain": "genesis.com",
+    "region": "South Korea",
+    "segment": "OEM"
+  },
+  {
+    "name": "Hyundai Motor Group",
+    "domain": "hyundaimotorgroup.com",
+    "region": "South Korea",
+    "segment": "OEM"
+  },
+  {
+    "name": "KGM",
+    "domain": "kg-mobility.com",
+    "region": "South Korea",
+    "segment": "OEM"
+  },
+  {
+    "name": "Ford",
+    "domain": "media.ford.com",
+    "region": "North America",
+    "segment": "OEM"
+  },
+  {
+    "name": "GM",
+    "domain": "news.gm.com",
+    "region": "North America",
+    "segment": "OEM"
+  },
+  {
+    "name": "Tesla",
+    "domain": "tesla.com",
+    "region": "North America",
+    "segment": "OEM"
+  },
+  {
+    "name": "Rivian",
+    "domain": "rivian.com",
+    "region": "North America",
+    "segment": "OEM"
+  },
+  {
+    "name": "Lucid",
+    "domain": "lucidmotors.com",
+    "region": "North America",
+    "segment": "OEM"
+  },
+  {
+    "name": "PACCAR",
+    "domain": "paccar.com",
+    "region": "North America",
+    "segment": "OEM"
+  },
+  {
+    "name": "Daimler Truck",
+    "domain": "daimlertruck.com",
+    "region": "North America",
+    "segment": "OEM"
+  },
+  {
+    "name": "Tata Motors",
+    "domain": "tatamotors.com",
+    "region": "India",
+    "segment": "OEM"
+  },
+  {
+    "name": "Mahindra",
+    "domain": "mahindra.com",
+    "region": "India",
+    "segment": "OEM"
+  },
+  {
+    "name": "Maruti Suzuki",
+    "domain": "marutisuzuki.com",
+    "region": "India",
+    "segment": "OEM"
+  },
+  {
+    "name": "Ashok Leyland",
+    "domain": "ashokleyland.com",
+    "region": "India",
+    "segment": "OEM"
+  },
+  {
+    "name": "Bajaj",
+    "domain": "bajajauto.com",
+    "region": "India",
+    "segment": "OEM"
+  },
+  {
+    "name": "TVS",
+    "domain": "tvsmotor.com",
+    "region": "India",
+    "segment": "OEM"
+  },
+  {
+    "name": "Hero",
+    "domain": "heromotocorp.com",
+    "region": "India",
+    "segment": "OEM"
+  },
+  {
+    "name": "Ather",
+    "domain": "atherenergy.com",
+    "region": "India",
+    "segment": "OEM"
+  },
+  {
+    "name": "Ola Electric",
+    "domain": "olaelectric.com",
+    "region": "India",
+    "segment": "OEM"
+  },
+  {
+    "name": "Force Motors",
+    "domain": "forcemotors.com",
+    "region": "India",
+    "segment": "OEM"
+  },
+  {
+    "name": "Eicher",
+    "domain": "eichermotors.com",
+    "region": "India",
+    "segment": "OEM"
+  },
+  {
+    "name": "VinFast",
+    "domain": "vinfastauto.com",
+    "region": "Southeast Asia",
+    "segment": "OEM"
+  },
+  {
+    "name": "Proton",
+    "domain": "proton.com",
+    "region": "Southeast Asia",
+    "segment": "OEM"
+  },
+  {
+    "name": "Perodua",
+    "domain": "perodua.com.my",
+    "region": "Southeast Asia",
+    "segment": "OEM"
+  },
+  {
+    "name": "Valeo",
+    "domain": "valeo.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Bosch",
+    "domain": "bosch-presse.de",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "ZF",
+    "domain": "zf.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Continental",
+    "domain": "continental.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Aumovio",
+    "domain": "aumovio.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "FORVIA",
+    "domain": "forvia.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Magna",
+    "domain": "magna.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Denso",
+    "domain": "denso.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Aisin",
+    "domain": "aisin.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Hyundai Mobis",
+    "domain": "mobis.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Aptiv",
+    "domain": "aptiv.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Autoliv",
+    "domain": "autoliv.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Schaeffler",
+    "domain": "schaeffler.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "BorgWarner",
+    "domain": "borgwarner.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Astemo",
+    "domain": "astemo.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "JTEKT",
+    "domain": "jtekt.co.jp",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Nidec",
+    "domain": "nidec.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Sumitomo Electric",
+    "domain": "sumitomoelectric.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Yazaki",
+    "domain": "yazaki-group.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Lear",
+    "domain": "lear.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Adient",
+    "domain": "adient.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Brose",
+    "domain": "brose.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Antolin",
+    "domain": "antolin.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Yanfeng",
+    "domain": "yanfeng.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "OPmobility",
+    "domain": "opmobility.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Gestamp",
+    "domain": "gestamp.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Motherson",
+    "domain": "motherson.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Ficosa",
+    "domain": "ficosa.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Harman",
+    "domain": "harman.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Visteon",
+    "domain": "visteon.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Gentex",
+    "domain": "gentex.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Panasonic",
+    "domain": "news.panasonic.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "LG",
+    "domain": "lgnewsroom.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Samsung Display",
+    "domain": "samsungdisplay.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "BOE",
+    "domain": "boe.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "AUO",
+    "domain": "auo.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Webasto",
+    "domain": "webasto-group.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Eberspaecher",
+    "domain": "eberspaecher.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Brembo",
+    "domain": "brembo.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Michelin",
+    "domain": "michelin.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Bridgestone",
+    "domain": "bridgestone.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Goodyear",
+    "domain": "goodyear.com",
+    "region": "Global",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "FORVIA HELLA",
+    "domain": "hella.com",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "Koito",
+    "domain": "koito.co.jp",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "Stanley Electric",
+    "domain": "stanley.co.jp",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "Marelli",
+    "domain": "marelli.com",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "ZKW",
+    "domain": "zkw-group.com",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "SL",
+    "domain": "slworld.com",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "Xingyu",
+    "domain": "xyl.cn",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "HASCO",
+    "domain": "hasco-group.com",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "Varroc",
+    "domain": "varroc.com",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "Lumax",
+    "domain": "lumaxworld.in",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "FIEM",
+    "domain": "fiemindustries.com",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "Uno Minda",
+    "domain": "unominda.com",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "Neolite",
+    "domain": "neolitezkw.com",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "ams OSRAM",
+    "domain": "ams-osram.com",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "Nichia",
+    "domain": "nichia.co.jp",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "Seoul Semiconductor",
+    "domain": "seoulsemicon.com",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "Lumileds",
+    "domain": "lumileds.com",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "Edison Opto",
+    "domain": "edison-opto.com.tw",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "Jenoptik",
+    "domain": "jenoptik.com",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "Instrument Systems",
+    "domain": "instrumentsystems.com",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "Lumentum",
+    "domain": "lumentum.com",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "Coherent",
+    "domain": "coherent.com",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "Covestro",
+    "domain": "covestro.com",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "Lumissil",
+    "domain": "lumissil.com",
+    "region": "Global",
+    "segment": "Lighting & optics"
+  },
+  {
+    "name": "NXP",
+    "domain": "nxp.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "Infineon",
+    "domain": "infineon.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "STMicroelectronics",
+    "domain": "st.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "Renesas",
+    "domain": "renesas.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "onsemi",
+    "domain": "onsemi.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "Texas Instruments",
+    "domain": "ti.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "Qualcomm",
+    "domain": "qualcomm.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "NVIDIA",
+    "domain": "nvidianews.nvidia.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "Mobileye",
+    "domain": "mobileye.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "Ambarella",
+    "domain": "ambarella.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "Melexis",
+    "domain": "melexis.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "ELMOS",
+    "domain": "elmos.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "Analog Devices",
+    "domain": "analog.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "Microchip",
+    "domain": "microchip.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "ROHM",
+    "domain": "rohm.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "Murata",
+    "domain": "murata.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "TDK",
+    "domain": "tdk.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "Vishay",
+    "domain": "vishay.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "TE Connectivity",
+    "domain": "te.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "Amphenol",
+    "domain": "amphenol.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "Molex",
+    "domain": "molex.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "Foxconn",
+    "domain": "honhai.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "TSMC",
+    "domain": "tsmc.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "GlobalFoundries",
+    "domain": "gf.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "Horizon Robotics",
+    "domain": "horizon.auto",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "Black Sesame",
+    "domain": "blacksesame.com",
+    "region": "Global",
+    "segment": "Semiconductors & electronics"
+  },
+  {
+    "name": "CATL",
+    "domain": "catl.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "LG Energy Solution",
+    "domain": "lgensol.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "Samsung SDI",
+    "domain": "samsungsdi.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "SK On",
+    "domain": "skon.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "Panasonic Energy",
+    "domain": "panasonic.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "Gotion",
+    "domain": "gotion.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "EVE Energy",
+    "domain": "evebattery.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "Northvolt",
+    "domain": "northvolt.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "BASF",
+    "domain": "basf.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "Dow",
+    "domain": "dow.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "SABIC",
+    "domain": "sabic.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "DuPont",
+    "domain": "dupont.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "Evonik",
+    "domain": "evonik.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "Arkema",
+    "domain": "arkema.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "Idemitsu",
+    "domain": "idemitsu.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "Asahi Kasei",
+    "domain": "asahi-kasei.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "AGC",
+    "domain": "agc.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "Corning",
+    "domain": "corning.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "Saint-Gobain",
+    "domain": "saint-gobain.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "Novelis",
+    "domain": "novelis.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "ArcelorMittal",
+    "domain": "arcelormittal.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "Nippon Steel",
+    "domain": "nipponsteel.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "Albemarle",
+    "domain": "albemarle.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "Umicore",
+    "domain": "umicore.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "SGL Carbon",
+    "domain": "sglcarbon.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "Syensqo",
+    "domain": "syensqo.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "Celanese",
+    "domain": "celanese.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "Trinseo",
+    "domain": "trinseo.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "3M",
+    "domain": "3m.com",
+    "region": "Global",
+    "segment": "Batteries & materials"
+  },
+  {
+    "name": "Hesai",
+    "domain": "hesaitech.com",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "RoboSense",
+    "domain": "robosense.ai",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "Ouster",
+    "domain": "ouster.com",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "Aeva",
+    "domain": "aeva.com",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "Innoviz",
+    "domain": "innoviz.tech",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "Luminar",
+    "domain": "luminartech.com",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "Waymo",
+    "domain": "waymo.com",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "Applied Intuition",
+    "domain": "appliedintuition.com",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "Elektrobit",
+    "domain": "elektrobit.com",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "Vector",
+    "domain": "vector.com",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "dSPACE",
+    "domain": "dspace.com",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "ETAS",
+    "domain": "etas.com",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "BlackBerry QNX",
+    "domain": "qnx.com",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "KPIT",
+    "domain": "kpit.com",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "Tata Elxsi",
+    "domain": "tataelxsi.com",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "EDAG",
+    "domain": "edag.com",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "AVL",
+    "domain": "avl.com",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "FEV",
+    "domain": "fev.com",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "IAV",
+    "domain": "iav.com",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "Dassault Systemes",
+    "domain": "3ds.com",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "Ansys",
+    "domain": "ansys.com",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "Keysight",
+    "domain": "keysight.com",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "Siemens",
+    "domain": "siemens.com",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "Synopsys",
+    "domain": "synopsys.com",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "Autodesk",
+    "domain": "autodesk.com",
+    "region": "Global",
+    "segment": "Software, sensing & engineering"
+  },
+  {
+    "name": "ANAND Group",
+    "domain": "anandgroupindia.com",
+    "region": "India",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Sona Comstar",
+    "domain": "sonacomstar.com",
+    "region": "India",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Bharat Forge",
+    "domain": "bharatforge.com",
+    "region": "India",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Endurance",
+    "domain": "endurancegroup.com",
+    "region": "India",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Suprajit",
+    "domain": "suprajit.com",
+    "region": "India",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Sandhar",
+    "domain": "sandhargroup.com",
+    "region": "India",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Rane",
+    "domain": "ranegroup.com",
+    "region": "India",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Rico Auto",
+    "domain": "ricoauto.in",
+    "region": "India",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Subros",
+    "domain": "subros.com",
+    "region": "India",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Pricol",
+    "domain": "pricol.com",
+    "region": "India",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "JBM",
+    "domain": "jbmgroup.com",
+    "region": "India",
+    "segment": "Systems & components"
+  },
+  {
+    "name": "Driving Vision News",
+    "domain": "drivingvisionnews.com",
+    "region": "Global",
+    "segment": "Industry media"
+  },
+  {
+    "name": "MarkLines",
+    "domain": "marklines.com",
+    "region": "Global",
+    "segment": "Industry media"
+  },
+  {
+    "name": "Automotive World",
+    "domain": "automotiveworld.com",
+    "region": "Global",
+    "segment": "Industry media"
+  },
+  {
+    "name": "Just Auto",
+    "domain": "just-auto.com",
+    "region": "Global",
+    "segment": "Industry media"
+  },
+  {
+    "name": "Automotive News",
+    "domain": "autonews.com",
+    "region": "Global",
+    "segment": "Industry media"
+  },
+  {
+    "name": "Automotive News Europe",
+    "domain": "europe.autonews.com",
+    "region": "Global",
+    "segment": "Industry media"
+  },
+  {
+    "name": "WardsAuto",
+    "domain": "wardsauto.com",
+    "region": "Global",
+    "segment": "Industry media"
+  },
+  {
+    "name": "Automotive Logistics",
+    "domain": "automotivelogistics.media",
+    "region": "Global",
+    "segment": "Industry media"
+  },
+  {
+    "name": "Automotive Interiors World",
+    "domain": "automotiveinteriorsworld.com",
+    "region": "Global",
+    "segment": "Industry media"
+  },
+  {
+    "name": "Automotive Testing Technology International",
+    "domain": "automotivetestingtechnologyinternational.com",
+    "region": "Global",
+    "segment": "Industry media"
+  },
+  {
+    "name": "ADAS & Autonomous Vehicle International",
+    "domain": "adasandautonomousvehicleinternational.com",
+    "region": "Global",
+    "segment": "Industry media"
+  },
+  {
+    "name": "LEDinside",
+    "domain": "ledinside.com",
+    "region": "Global",
+    "segment": "Industry media"
+  },
+  {
+    "name": "LED professional",
+    "domain": "led-professional.com",
+    "region": "Global",
+    "segment": "Industry media"
+  },
+  {
+    "name": "Electrive",
+    "domain": "electrive.com",
+    "region": "Global",
+    "segment": "Industry media"
+  },
+  {
+    "name": "InsideEVs",
+    "domain": "insideevs.com",
+    "region": "Global",
+    "segment": "Industry media"
+  },
+  {
+    "name": "Motor1",
+    "domain": "motor1.com",
+    "region": "Global",
+    "segment": "Industry media"
+  },
+  {
+    "name": "Autocar",
+    "domain": "autocar.co.uk",
+    "region": "Global",
+    "segment": "Industry media"
+  },
+  {
+    "name": "Car and Driver",
+    "domain": "caranddriver.com",
+    "region": "Global",
+    "segment": "Industry media"
+  },
+  {
+    "name": "SAE Media",
+    "domain": "saemediagroup.com",
+    "region": "Global",
+    "segment": "Industry media"
+  },
+  {
+    "name": "CarNewsChina",
+    "domain": "carnewschina.com",
+    "region": "China",
+    "segment": "Industry media"
+  },
+  {
+    "name": "Gasgoo",
+    "domain": "autonews.gasgoo.com",
+    "region": "China",
+    "segment": "Industry media"
+  },
+  {
+    "name": "CnEVPost",
+    "domain": "cnevpost.com",
+    "region": "China",
+    "segment": "Industry media"
+  },
+  {
+    "name": "China Daily Auto",
+    "domain": "chinadaily.com.cn",
+    "region": "China",
+    "segment": "Industry media"
+  },
+  {
+    "name": "Yicai",
+    "domain": "yicaiglobal.com",
+    "region": "China",
+    "segment": "Industry media"
+  },
+  {
+    "name": "36Kr",
+    "domain": "36kr.com",
+    "region": "China",
+    "segment": "Industry media"
+  },
+  {
+    "name": "Autocar India",
+    "domain": "autocarindia.com",
+    "region": "India",
+    "segment": "Industry media"
+  },
+  {
+    "name": "ETAuto",
+    "domain": "auto.economictimes.indiatimes.com",
+    "region": "India",
+    "segment": "Industry media"
+  },
+  {
+    "name": "Autocar Professional",
+    "domain": "autocarpro.in",
+    "region": "India",
+    "segment": "Industry media"
+  },
+  {
+    "name": "HT Auto",
+    "domain": "auto.hindustantimes.com",
+    "region": "India",
+    "segment": "Industry media"
+  },
+  {
+    "name": "BikeWale",
+    "domain": "bikewale.com",
+    "region": "India",
+    "segment": "Industry media"
+  },
+  {
+    "name": "UNECE",
+    "domain": "unece.org",
+    "region": "Global",
+    "segment": "Regulation & research"
+  },
+  {
+    "name": "Euro NCAP",
+    "domain": "euroncap.com",
+    "region": "Global",
+    "segment": "Regulation & research"
+  },
+  {
+    "name": "IIHS",
+    "domain": "iihs.org",
+    "region": "Global",
+    "segment": "Regulation & research"
+  },
+  {
+    "name": "NHTSA",
+    "domain": "nhtsa.gov",
+    "region": "Global",
+    "segment": "Regulation & research"
+  },
+  {
+    "name": "European Commission",
+    "domain": "ec.europa.eu",
+    "region": "Global",
+    "segment": "Regulation & research"
+  },
+  {
+    "name": "ACEA",
+    "domain": "acea.auto",
+    "region": "Global",
+    "segment": "Regulation & research"
+  },
+  {
+    "name": "OICA",
+    "domain": "oica.net",
+    "region": "Global",
+    "segment": "Regulation & research"
+  },
+  {
+    "name": "IEA",
+    "domain": "iea.org",
+    "region": "Global",
+    "segment": "Regulation & research"
+  },
+  {
+    "name": "SAE International",
+    "domain": "sae.org",
+    "region": "Global",
+    "segment": "Regulation & research"
+  },
+  {
+    "name": "ICCT",
+    "domain": "theicct.org",
+    "region": "Global",
+    "segment": "Regulation & research"
+  },
+  {
+    "name": "CLEPA",
+    "domain": "clepa.eu",
+    "region": "Global",
+    "segment": "Regulation & research"
+  },
+  {
+    "name": "ACMA",
+    "domain": "acma.in",
+    "region": "Global",
+    "segment": "Regulation & research"
+  },
+  {
+    "name": "ARAI",
+    "domain": "araiindia.com",
+    "region": "Global",
+    "segment": "Regulation & research"
+  },
+  {
+    "name": "JAMA",
+    "domain": "jama.or.jp",
+    "region": "Global",
+    "segment": "Regulation & research"
+  },
+  {
+    "name": "JATO",
+    "domain": "jato.com",
+    "region": "Global",
+    "segment": "Regulation & research"
+  },
+  {
+    "name": "S&P Global Mobility",
+    "domain": "spglobal.com",
+    "region": "Global",
+    "segment": "Regulation & research"
+  },
+  {
+    "name": "Fraunhofer",
+    "domain": "fraunhofer.de",
+    "region": "Global",
+    "segment": "Regulation & research"
+  },
+  {
+    "name": "CES",
+    "domain": "ces.tech",
+    "region": "Global",
+    "segment": "Regulation & research"
+  },
+  {
+    "name": "IAA Mobility",
+    "domain": "iaa-mobility.com",
+    "region": "Global",
+    "segment": "Regulation & research"
+  },
+  {
+    "name": "Auto Shanghai",
+    "domain": "autoshanghai.org",
+    "region": "Global",
+    "segment": "Regulation & research"
+  },
+  {
+    "name": "Japan Mobility Show",
+    "domain": "japan-mobility-show.com",
+    "region": "Global",
+    "segment": "Regulation & research"
+  },
+  {
+    "name": "SEMA",
+    "domain": "sema.org",
+    "region": "Global",
+    "segment": "Regulation & research"
+  }
+]
